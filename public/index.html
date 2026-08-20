@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build a baseball performance profile and explore an illustrative annual salary range.">
+  <title>Diamond Value Lab</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>[hidden]{display:none!important}</style>
+</head>
+<body>
+  <header class="hero">
+    <nav><a class="brand" href="/">DVL<span>.</span></a><a href="#method">Method</a></nav>
+    <div class="hero-grid">
+      <div>
+        <p class="kicker">BASEBALL PERFORMANCE ESTIMATOR</p>
+        <h1>Put a dollar range on the box score.</h1>
+        <p class="lede">Shape a hitter or pitcher profile and see how production, playing time, and age influence an illustrative annual value.</p>
+      </div>
+      <div class="diamond" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="workspace" aria-labelledby="lab-title">
+      <div class="panel form-panel">
+        <div class="section-head">
+          <div><p class="eyebrow">THE LAB</p><h2 id="lab-title">Build a player profile</h2></div>
+          <div class="tabs" role="tablist"><button class="tab active" data-role="batter">Hitter</button><button class="tab" data-role="pitcher">Pitcher</button></div>
+        </div>
+        <form id="profileForm">
+          <div id="fields" class="field-grid"></div>
+          <button class="calculate" type="submit">Estimate annual value <span>→</span></button>
+        </form>
+      </div>
+
+      <aside class="panel result-panel" aria-live="polite">
+        <p class="eyebrow light">ESTIMATED RANGE</p>
+        <div id="emptyResult" class="empty-result"><div class="ball">⚾</div><h2>Your result lands here.</h2><p>Adjust the profile, then run the estimate.</p></div>
+        <div id="result" hidden>
+          <p id="tier" class="tier"></p>
+          <div id="midpoint" class="money"></div>
+          <p class="money-label">illustrative annual midpoint</p>
+          <div class="range"><span id="low"></span><div><i></i></div><span id="high"></span></div>
+          <div id="factors" class="factors"></div>
+          <p class="disclaimer">Educational estimate only. Real contracts depend on service time, defense, health, position, market demand, and negotiation.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="method" class="method">
+      <p class="eyebrow">HOW IT WORKS</p>
+      <h2>Transparent by design.</h2>
+      <div class="method-grid">
+        <article><span>01</span><h3>Rate production</h3><p>Performance is adjusted for opportunity so partial seasons remain comparable.</p></article>
+        <article><span>02</span><h3>Reward availability</h3><p>Plate appearances and innings add both value and confidence to the estimate.</p></article>
+        <article><span>03</span><h3>Show the drivers</h3><p>Instead of a black-box answer, the result exposes the strongest components.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><strong>Diamond Value Lab</strong><span>An independent educational baseball project.</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
