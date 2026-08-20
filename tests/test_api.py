@@ -8,7 +8,7 @@ client = TestClient(app)
 def test_home_page_loads():
     response = client.get("/")
     assert response.status_code == 200
-    assert "Diamond Value Lab" in response.text
+    assert "Value Lab" in response.text
 
 
 def test_health():

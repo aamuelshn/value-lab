@@ -1,6 +1,6 @@
-# Diamond Value Lab
+# Value Lab
 
-Diamond Value Lab is an original baseball performance explorer that turns a hitter or pitcher stat line into an illustrative annual value range. It uses a transparent scoring model and shows the factors behind every estimate.
+Value Lab is an original baseball performance explorer that turns a hitter or pitcher stat line into an illustrative annual value range. It uses a transparent scoring model and shows the factors behind every estimate.
 
 ## What it includes
 

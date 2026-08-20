@@ -10,7 +10,7 @@ from src.valuation import estimate_batter, estimate_pitcher
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT / "public"
 
-app = FastAPI(title="Diamond Value Lab", version="1.0.0")
+app = FastAPI(title="Value Lab", version="1.0.0")
 
 
 class BatterProfile(BaseModel):

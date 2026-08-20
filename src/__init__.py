@@ -1,1 +1,1 @@
-"""Baseball valuation logic for Diamond Value Lab."""
+"""Baseball valuation logic for Value Lab."""
